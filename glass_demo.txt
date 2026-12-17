@@ -1,0 +1,1 @@
+{"dpr": 1.0, "geo": "PyQt6.QtCore.QRect(0, 0, 2560, 1440)", "glass": true, "opacity": 0.3, "tint": [84, 93, 107], "win": 26200, "last": [], "excluded": true, "frost_on": true}

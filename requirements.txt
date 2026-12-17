@@ -1,0 +1,7 @@
+PyQt6>=6.5
+anthropic>=0.40   # facoltativo: solo se usi Claude con chiave API
+# rilevamento musica/video su Windows (facoltativo)
+winrt-runtime>=3.0; sys_platform == "win32"
+winrt-Windows.Foundation>=3.0; sys_platform == "win32"
+winrt-Windows.Foundation.Collections>=3.0; sys_platform == "win32"
+winrt-Windows.Media.Control>=3.0; sys_platform == "win32"

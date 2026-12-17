@@ -1,0 +1,1 @@
+{"A": [true, true], "C": [true, true], "D": [true], "E": [0, 0], "F": [true, true]}
